@@ -1,3 +1,12 @@
+# **RESUMEN**
+La gestión ágil surgió como respuesta a la gestión predictiva, propia de la Revolución Industrial, que funciona bien en entornos estables como la construcción, pero no en las llamadas empresas del conocimiento, donde los requisitos cambian rápidamente y la innovación es clave.
+
+En lugar de planificar todo al inicio, la agilidad propone entregar valor de forma temprana y continua, adaptándose al cambio. El origen del pensamiento ágil se remonta a la crisis del software de 1968, cuando se cuestionó si la ingeniería de procesos y la planificación cerrada eran adecuadas para el desarrollo de software. Esto llevó a una crítica de modelos como CMM, dando paso a metodologías más ligeras.
+
+En 2001, 17 profesionales firmaron el Manifiesto Ágil, que establece cuatro valores: personas e interacción sobre procesos; software funcionando sobre documentación extensa; colaboración con el cliente sobre negociación contractual; y respuesta al cambio sobre seguimiento de un plan. Dentro de estos enfoques nace Scrum, inspirado en un modelo de equipos autogestionados descrito por Nonaka y Takeuchi en los años 80. Scrum promueve el desarrollo incremental, la autogestión, el trabajo en equipo multidisciplinar y la mejora continua.
+
+El manual diferencia entre prácticas (roles, artefactos, eventos) y principios y valores, destacando que sin estos últimos, las prácticas no generan verdadera agilidad.
+
 # **GLOSARIO**
 
 Antítesis: Enfoque que surge como oposición a otro modelo previo; en el libro, la gestión ágil aparece como antítesis de la gestión predictiva.
