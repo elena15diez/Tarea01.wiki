@@ -53,3 +53,6 @@ Los cinco eventos son:
 • Scrum diario (reunión diaria, de pie, ≤15 min). 
 • Revisión del sprint (demo del incremento). 
 • Retrospectiva del sprint (mejora continua).
+
+# **REVISIÓN**
+Tras leer todo el documento, la revisión esta completada y sin fallos aparentes
