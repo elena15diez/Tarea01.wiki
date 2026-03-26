@@ -1,4 +1,4 @@
-**GLOSARIO  
+#**GLOSARIO**
 
 Antítesis: Enfoque que surge como oposición a otro modelo previo; en el libro, la gestión ágil aparece como antítesis de la gestión predictiva.
 
