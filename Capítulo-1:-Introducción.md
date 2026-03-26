@@ -29,7 +29,7 @@ Ingeniería de procesos: Disciplina que basa la calidad del producto en la defin
 
 Timeboxing: Técnica que consiste en fijar periodos de tiempo cerrados para realizar una tarea o iteración, manteniendo un ritmo constante de trabajo.
 
-# **Diagrama conceptual**
+# **DIAGRAMA CONCEPTUAL**
 <img width="690" height="309" alt="Diagrama sin título drawio (2)" src="https://github.com/user-attachments/assets/be6c90eb-31a5-47fc-87d0-67461173a7ba" />
 
 # **PREGUNTAS DE COMPRENSIÓN**
