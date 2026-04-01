@@ -8,3 +8,5 @@ Además, se distingue entre personas comprometidas (quienes desarrollan el produ
 En resumen, Scrum busca entregar valor de forma rápida y continua, adaptándose al cambio y aprovechando el conocimiento del equipo.
 
 # **DIAGRAMA CONCEPTUAL**
+<img width="809" height="316" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/6c535f26-6848-4e1d-a40f-716e51511bbb" />
+
