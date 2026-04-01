@@ -6,3 +6,6 @@ El funcionamiento es cíclico: se seleccionan tareas, se planifica el sprint, el
 Scrum se basa en varios principios clave: desarrollo incremental, revisión continua, solapamiento de fases, autogestión del equipo y colaboración. Esto permite adaptarse rápidamente a cambios y detectar errores de forma temprana.
 Además, se distingue entre personas comprometidas (quienes desarrollan el producto) e implicadas (interesados externos).
 En resumen, Scrum busca entregar valor de forma rápida y continua, adaptándose al cambio y aprovechando el conocimiento del equipo.
+
+# **DIAGRAMA CONCEPTUAL**
+![alt]("C:\Users\elena\Downloads\Diagrama sin título.drawio.png")
