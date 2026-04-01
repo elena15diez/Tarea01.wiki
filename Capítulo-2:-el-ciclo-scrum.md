@@ -1,4 +1,4 @@
-#**RESUMEN**
+# **RESUMEN**
 
 El ciclo Scrum es un marco de trabajo ágil basado en iteraciones llamadas sprints, en las que se desarrolla el producto de forma incremental. Se parte de una visión general y, en cada sprint (de 1 a 4 semanas), se entrega un incremento funcional del producto, es decir, una parte ya utilizable
 El ciclo se compone de tres elementos principales. Primero, los roles: el “Product Owner”, responsable del valor del producto y de decidir qué se hace; el “Scrum Master”, que facilita el proceso y elimina obstáculos y los desarrolladores, que construyen el producto. Segundo, los artefactos: la pila del producto (lista de requisitos), la pila del sprint (tareas del sprint actual) y el incremento final. Tercero, los eventos: planificación del sprint, reuniones diarias (scrum diario), revisión del sprint y retrospectiva.
