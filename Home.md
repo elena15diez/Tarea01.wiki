@@ -7,4 +7,3 @@ Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a compr
 Nuestras principales fuentes bibliográficas son:
 
 Libro: [SCRUM MASTER](https://ubuvirtual.ubu.es/mod/resource/view.php?id=3382818)
-Libro: 
