@@ -32,3 +32,5 @@ Velocidad: Métrica de rendimiento que indica la cantidad de trabajo (medido hab
 # **DIAGRAMA CONCEPTUAL**
 <img width="809" height="316" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/6c535f26-6848-4e1d-a40f-716e51511bbb" />
 
+# **REVISIÓN**
+Tras leer todo el documento, la revisión esta completada y sin fallos aparentes
