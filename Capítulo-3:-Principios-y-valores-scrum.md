@@ -9,7 +9,8 @@ Además, es fundamental el apoyo de la dirección para que estos valores se mant
 ![alt](<img width="1325" height="729" alt="Captura de pantalla 2026-03-24 190948" src="https://github.com/user-attachments/assets/30053a0d-011d-4834-9b96-88627e3505de" />)
 # **PREGUNTAS DE COMPRENSIÓN**
 1. ¿Por qué no funcionan las prácticas de Scrum sin principios y valores?
-#Porque las prácticas no son procesos automáticos sino que necesitan una base cultural y de pensamiento para obtener buenos resultados.
+
+Porque las prácticas no son procesos automáticos sino que necesitan una base cultural y de pensamiento para obtener buenos resultados.
 
 2. ¿Qué significa el desarrollo iterativo e incremental en Scrum?
 Significa que el producto se construye poco a poco, empezando por una versión básica y mejorándola poco a poco.
