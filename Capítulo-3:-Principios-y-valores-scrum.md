@@ -5,6 +5,8 @@ Otros principios importantes son la sincronización entre equipos cuando trabaja
 Por otro lado, los valores están relacionados con la cultura de la organización. Una empresa ágil debe fomentar aspectos como la confianza, la claridad, la valoración del talento, la asertividad, una estructura poco jerárquica y un propósito común.
 
 Además, es fundamental el apoyo de la dirección para que estos valores se mantengan, proporcionando recursos y formación. Sin una cultura alineada, aplicar Scrum solo como conjunto de técnicas no genera buenos resultados.
+# **DIAGRAMA**
+![alt](<img width="1325" height="729" alt="Captura de pantalla 2026-03-24 190948" src="https://github.com/user-attachments/assets/8469d9ed-fbe1-402e-9c25-19e51cb10974" />)
 # **PREGUNTAS DE COMPRENSIÓN**
 1. ¿Por qué no funcionan las prácticas de Scrum sin principios y valores?
 Porque las prácticas no son procesos automáticos sino que necesitan una base cultural y de pensamiento para obtener buenos resultados.
