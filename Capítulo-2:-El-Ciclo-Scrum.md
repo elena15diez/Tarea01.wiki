@@ -32,6 +32,7 @@ Velocidad: Métrica de rendimiento que indica la cantidad de trabajo (medido hab
 # **DIAGRAMA CONCEPTUAL**
 <img width="809" height="316" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/6c535f26-6848-4e1d-a40f-716e51511bbb" />
 # **PREGUNTAS DE COMPRENSIÓN**
+
 1. ¿Qué es un sprint y qué se obtiene al final de cada uno?
 Un sprint es un ciclo de trabajo de duración limitada (1 a 4 semanas) en el que se desarrolla una parte del producto. Al final se obtiene un incremento funcional, es decir, una versión que puede usarse del producto.
 
