@@ -9,15 +9,18 @@ Además, es fundamental el apoyo de la dirección para que estos valores se mant
 <img width="1325" height="729" alt="Captura de pantalla 2026-03-24 190948" src="https://github.com/user-attachments/assets/201b69cb-8cee-43a3-be02-def3263193bd" />
 
 # **PREGUNTAS DE COMPRENSIÓN**
-1. ¿Por qué no funcionan las prácticas de Scrum sin principios y valores?
+**1. ¿Por qué no funcionan las prácticas de Scrum sin principios y valores?**
 
 Porque las prácticas no son procesos automáticos sino que necesitan una base cultural y de pensamiento para obtener buenos resultados.
 
-2. ¿Qué significa el desarrollo iterativo e incremental en Scrum?
+**2. ¿Qué significa el desarrollo iterativo e incremental en Scrum?**
+
 Significa que el producto se construye poco a poco, empezando por una versión básica y mejorándola poco a poco.
 
-3. ¿Qué papel tienen las personas en Scrum frente a los procesos?
+**3. ¿Qué papel tienen las personas en Scrum frente a los procesos?**
+
 Las personas son lo más importante, ya que su conocimiento, talento y colaboración determinan la calidad del producto.
 
-4. ¿Qué valores debe fomentar una organización ágil?
+**4. ¿Qué valores debe fomentar una organización ágil?**
+
 Confianza, claridad, valoración del talento, una estructura poco jerárquica y un propósito común.
