@@ -6,7 +6,8 @@ Por otro lado, los valores están relacionados con la cultura de la organizació
 
 Además, es fundamental el apoyo de la dirección para que estos valores se mantengan, proporcionando recursos y formación. Sin una cultura alineada, aplicar Scrum solo como conjunto de técnicas no genera buenos resultados.
 # **DIAGRAMA**
-![alt](<img width="1325" height="729" alt="Captura de pantalla 2026-03-24 190948" src="https://github.com/user-attachments/assets/30053a0d-011d-4834-9b96-88627e3505de" />)
+<img width="1325" height="729" alt="Captura de pantalla 2026-03-24 190948" src="https://github.com/user-attachments/assets/201b69cb-8cee-43a3-be02-def3263193bd" />
+
 # **PREGUNTAS DE COMPRENSIÓN**
 1. ¿Por qué no funcionan las prácticas de Scrum sin principios y valores?
 
