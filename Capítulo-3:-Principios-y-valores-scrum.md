@@ -47,3 +47,6 @@ Las personas son lo más importante, ya que su conocimiento, talento y colaborac
 **4. ¿Qué valores debe fomentar una organización ágil?**
 
 Confianza, claridad, valoración del talento, una estructura poco jerárquica y un propósito común.
+
+# **REVISIÓN**
+revisado
