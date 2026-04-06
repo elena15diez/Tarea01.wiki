@@ -5,6 +5,29 @@ Otros principios importantes son la sincronización entre equipos cuando trabaja
 Por otro lado, los valores están relacionados con la cultura de la organización. Una empresa ágil debe fomentar aspectos como la confianza, la claridad, la valoración del talento, la asertividad, una estructura poco jerárquica y un propósito común.
 
 Además, es fundamental el apoyo de la dirección para que estos valores se mantengan, proporcionando recursos y formación. Sin una cultura alineada, aplicar Scrum solo como conjunto de técnicas no genera buenos resultados.
+
+# **GLOSARIO**
+
+Andon: Sistema de control visual situado en el propio entorno de trabajo que alerta de forma inmediata sobre el funcionamiento normal o la aparición de fallos.
+
+Diagrama de espina (Ishikawa): Herramienta gráfica utilizada en retrospectivas para analizar visualmente las relaciones de causa y efecto que originan un problema concreto.
+
+Estimación de póquer: Práctica de planificación en la que el equipo usa cartas (usualmente con la sucesión de Fibonacci) para consensuar el esfuerzo de cada tarea, lo que ayuda a evitar discusiones circulares y fomenta la participación.
+
+Gráfico Burn down (Avance): Diagrama actualizado diariamente por el equipo que representa, de forma decreciente, el esfuerzo o trabajo pendiente a lo largo de los días de un sprint.
+
+Gráfico Burn up (Producto): Diagrama gestionado por el Propietario del Producto que refleja la evolución total y la previsión del producto a lo largo de varios sprints.
+
+Kanban: Técnica de gestión visual para controlar un flujo de trabajo continuo (sin dividir el trabajo en sprints de duración predeterminada), moviendo tareas por distintas columnas de estado en un tablero.
+
+Poka-yoke: Técnicas de trabajo diseñadas "a prueba de errores" con el objetivo de hacer imposible que se cometa un fallo humano o para resaltarlo de manera muy evidente si ocurre.
+
+Principios vs. Valores: Diferenciación fundamental para el éxito ágil: los "principios" sirven de soporte para aplicar las prácticas (el cómo se trabaja), mientras que los "valores" son los que sostienen la cultura de la organización (el talento, la confianza y la asertividad).
+
+Trabajo en pareja (Pair programming): Práctica en la que dos personas ejecutan una misma tarea de forma simultánea y conjunta, alternando la ejecución y la supervisión para reducir fallos.
+
+WIP (Work in Process): Límite que restringe el número máximo de tareas que pueden estar a la vez en la misma fase de un tablero Kanban, con el fin de identificar cuellos de botella tempranamente.
+
 # **DIAGRAMA**
 <img width="1325" height="729" alt="Captura de pantalla 2026-03-24 190948" src="https://github.com/user-attachments/assets/201b69cb-8cee-43a3-be02-def3263193bd" />
 
