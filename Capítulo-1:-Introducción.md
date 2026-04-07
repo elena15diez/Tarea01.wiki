@@ -58,5 +58,13 @@ Los cinco eventos son:
 * Revisión del sprint (demo del incremento). 
 * Retrospectiva del sprint (mejora continua).
 
+# **ENLACES**
+
+[El Manifiesto Ágil](https://agilemanifesto.org/iso/es/manifesto.html)
+* Este documento contiene los principios originales redactados en 2001 que dieron lugar a todas las metodologías ágiles.
+
+[The New New Product Development Game](https://hbr.org/1986/01/the-new-new-product-development-game)
+* Este es el artículo original de 1986 de Nonaka y Takeuchi donde se acuñó por primera vez el término "Scrum" basándose en el rugby.
+
 # **REVISIÓN**
 Tras leer todo el documento, la revisión esta completada y sin fallos aparentes
