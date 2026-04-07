@@ -1,4 +1,4 @@
-Somos el equipo de trabajo <> de la Universidad de Burgos del Grado de Ingeniería de la Salud.
+Somos alumnas de la Universidad de Burgos del Grado de Ingeniería de la Salud.
 
 **Alicia Campo (@aliciacdq), Paula Crespo (@paula-crespo), Elena Diez (@elena15diez) y Marina García (@mgc1049)**
 
