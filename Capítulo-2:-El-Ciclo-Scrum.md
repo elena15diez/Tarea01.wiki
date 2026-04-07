@@ -47,5 +47,16 @@ Desarrolladores: crean el producto
 
 Porque trabaja de forma incremental y adaptativa, permite cambios durante el desarrollo, fomenta la colaboración y realiza revisiones continuas para mejorar el producto y el proceso.
 
+# **ENLACES**
+
+[La Guía Scrum](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Spanish-European.pdf)
+* Documento oficial escrito por los creadores de Scrum (Ken Schwaber y Jeff Sutherland). Es la principal fuente de verdad sobre roles, eventos y artefactos.
+
+[Roles en Scrum (Guía de Atlassian)](https://www.atlassian.com/es/agile/scrum/roles)
+* Explicación muy visual y práctica sobre las responsabilidades del Product Owner, el Scrum Master y el Equipo de Desarrollo.
+
+[Ceremonias y Eventos Scrum (Guía de Atlassian)](https://www.atlassian.com/es/agile/scrum/ceremonies)
+* Tutorial detallado sobre cómo llevar a cabo el Sprint Planning, la Daily, la Review y la Retrospectiva con éxito.
+
 # **REVISIÓN**
 Tras leer todo el documento, la revisión esta completada y sin fallos aparentes
