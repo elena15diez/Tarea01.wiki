@@ -48,5 +48,13 @@ Las personas son lo más importante, ya que su conocimiento, talento y colaborac
 
 Confianza, claridad, valoración del talento, una estructura poco jerárquica y un propósito común.
 
+# **ENLACES**
+
+[Técnicas de Estimación Ágil y Planning Poker](https://www.atlassian.com/es/agile/project-management/estimation)
+* Guía práctica de cómo los equipos estiman el trabajo usando Puntos de Historia y dinámicas como el Póquer de Estimación.
+
+[Métricas Ágiles: Gráficos Burn down y Burn up](https://www.atlassian.com/es/agile/project-management/metrics)
+* Árticulo que explica cómo leer y usar correctamente los graficos burn down (de avance) para medir el trabajo pendiente del Sprint.
+
 # **REVISIÓN**
 revisado
